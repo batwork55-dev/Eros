@@ -120,9 +120,9 @@ All shots are from the live site (1280×800). The login form is empty. The Whats
 
 ## Author
 
-**Eros** was imagined, designed, and led by **Batboy** ([@batwork55-dev](https://github.com/batwork55-dev)): the idea, the product decisions, code review, and testing.
+**Eros** was imagined, designed, and led by **Batboy** ([@batwork55-dev](https://github.com/batwork55-dev)): the idea, the product decisions, the database design (shops, orders, customers, messages, and their statuses), code review, and testing.
 
-The code was written with **Grok Bot** as a development assistant: the server, the database, the seller and admin dashboards, the WhatsApp integration, and the backup system.
+The code was written with **Grok Bot** as a development assistant: the server, the seller and admin dashboards, the WhatsApp integration, and the backup system.
 
 ## Contact
 
