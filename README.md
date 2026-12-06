@@ -103,6 +103,21 @@ What remains before shops can message real customers:
 
 There are no public usage or delivery-rate figures to share yet.
 
+## Screenshots
+
+All shots are from the live site (1280×800). The login form is empty. The WhatsApp conversation on the login page is a marketing mock-up. Dashboard, orders and settings are the live shop **oo**, filled for this capture with five clearly labelled `DEMO-SHOWCASE-…` orders (fake names and numbers). Phone numbers and emails are blurred. Those demo orders were removed afterwards.
+
+![Login](docs/screenshots/01-login.png)
+
+![Seller dashboard](docs/screenshots/02-dashboard.png)
+
+![Orders](docs/screenshots/03-orders.png)
+
+![Settings](docs/screenshots/04-settings.png)
+
+![Admin](docs/screenshots/05-admin.png)
+
+
 ## Built with Grok
 
 Eros was designed, built, and is operated with **Grok** (Grok Bot): the server, the database, the seller and admin dashboards, the WhatsApp integration, and the backup system.
