@@ -118,9 +118,11 @@ All shots are from the live site (1280×800). The login form is empty. The Whats
 ![Admin](docs/screenshots/05-admin.png)
 
 
-## Built with Grok
+## Author
 
-Eros was designed, built, and is operated with **Grok** (Grok Bot): the server, the database, the seller and admin dashboards, the WhatsApp integration, and the backup system.
+**Eros** was imagined, designed, and led by **Batboy** ([@batwork55-dev](https://github.com/batwork55-dev)): the idea, the product decisions, code review, and testing.
+
+The code was written with **Grok Bot** as a development assistant: the server, the database, the seller and admin dashboards, the WhatsApp integration, and the backup system.
 
 ## Contact
 
